@@ -886,6 +886,223 @@
         transform: translateY(-1px);
       }
     }
+    /* Before & After comparison cards + work gallery */
+    .wm-ba-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+    @media (min-width: 1024px) {
+      .wm-ba-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.25rem 1.75rem;
+      }
+    }
+    .wm-ba-card {
+      background: #ffffff;
+      border: 1px solid rgba(35, 37, 41, 0.1);
+      border-radius: 1rem;
+      box-shadow: 0 8px 24px rgba(35, 37, 41, 0.07);
+      padding: 0.55rem;
+    }
+    @media (min-width: 640px) {
+      .wm-ba-card {
+        padding: 0.7rem;
+      }
+    }
+    .wm-ba-pair {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    @media (min-width: 640px) {
+      .wm-ba-pair {
+        gap: 0.4rem;
+      }
+    }
+    .wm-ba-shot {
+      position: relative;
+      flex: 1 1 0;
+      min-width: 0;
+    }
+    .wm-ba-shot button,
+    .wm-action-shot button {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: zoom-in;
+      border-radius: 0.7rem;
+    }
+    .wm-ba-shot button:focus-visible,
+    .wm-action-shot button:focus-visible {
+      outline: 2px solid #6dba2e;
+      outline-offset: 3px;
+    }
+    .wm-ba-frame {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      border-radius: 0.7rem;
+      background: #f8fafc;
+      box-shadow: 0 2px 8px rgba(35, 37, 41, 0.08);
+    }
+    .wm-ba-frame img,
+    .wm-action-shot img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .wm-ba-badge {
+      position: absolute;
+      top: 0.45rem;
+      left: 0.45rem;
+      z-index: 2;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 0.625rem;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      text-transform: uppercase;
+      padding: 0.32rem 0.48rem;
+      border-radius: 0.28rem;
+      pointer-events: none;
+    }
+    @media (min-width: 640px) {
+      .wm-ba-badge {
+        font-size: 0.6875rem;
+        padding: 0.38rem 0.55rem;
+      }
+    }
+    .wm-ba-badge--before {
+      background: #232529;
+      color: #ffffff;
+    }
+    .wm-ba-badge--after {
+      background: #6dba2e;
+      color: #ffffff;
+    }
+    .wm-ba-arrow {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.65rem;
+      height: 1.65rem;
+      margin: 0 -0.15rem;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid rgba(35, 37, 41, 0.12);
+      box-shadow: 0 2px 8px rgba(35, 37, 41, 0.12);
+      color: #6dba2e;
+      z-index: 3;
+    }
+    @media (min-width: 640px) {
+      .wm-ba-arrow {
+        width: 2rem;
+        height: 2rem;
+        margin: 0 -0.05rem;
+      }
+    }
+    .wm-ba-arrow svg {
+      width: 0.85rem;
+      height: 0.85rem;
+      display: block;
+    }
+    @media (min-width: 640px) {
+      .wm-ba-arrow svg {
+        width: 1rem;
+        height: 1rem;
+      }
+    }
+    .wm-action-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+    @media (min-width: 1024px) {
+      .wm-action-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1.1rem;
+      }
+    }
+    .wm-action-shot {
+      position: relative;
+    }
+    .wm-action-frame {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      border-radius: 0.75rem;
+      background: #ffffff;
+      border: 1px solid rgba(35, 37, 41, 0.1);
+      box-shadow: 0 6px 18px rgba(35, 37, 41, 0.07);
+    }
+    .wm-lightbox {
+      max-width: min(92vw, 56rem);
+      max-height: 92vh;
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+    .wm-lightbox::backdrop {
+      background: rgba(15, 17, 19, 0.88);
+    }
+    .wm-lightbox-inner {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .wm-lightbox img {
+      display: block;
+      max-width: 92vw;
+      max-height: 82vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 0.5rem;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+      background: #111;
+    }
+    .wm-lightbox-close {
+      position: absolute;
+      top: -0.35rem;
+      right: -0.15rem;
+      width: 2.5rem;
+      height: 2.5rem;
+      border: 0;
+      border-radius: 999px;
+      background: #232529;
+      color: #fff;
+      font-size: 1.35rem;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+    .wm-lightbox-close:hover,
+    .wm-lightbox-close:focus-visible {
+      background: #6dba2e;
+      outline: none;
+    }
+    .wm-lightbox-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.88);
+      text-align: center;
+      max-width: 40rem;
+      padding: 0 0.5rem;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wm-lightbox {
+        animation: none;
+      }
+    }
 
 
   </style>
@@ -1074,65 +1291,202 @@
     </div>
   </section>
 
-  <section id="work-in-action" class="py-14 sm:py-20 bg-white border-t border-dark/10" aria-labelledby="work-in-action-heading">
+  <section id="before-after" class="py-14 sm:py-20 bg-white border-t border-dark/10" aria-labelledby="before-after-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10 animate-on-scroll">
-        <h2 id="work-in-action-heading" class="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-dark mb-4">Our work in Action!</h2>
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12 animate-on-scroll">
+        <h2 id="before-after-heading" class="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-dark mb-3">Before &amp; After</h2>
+        <p class="text-dark/75 text-base sm:text-lg leading-relaxed">Real jobs. Real results.</p>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-4 max-w-5xl mx-auto animate-on-scroll">
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-01.jpg" alt="WayMaker team member with a fully loaded rubbish trailer at a disposal facility" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
+      <div class="wm-ba-grid max-w-6xl mx-auto animate-on-scroll">
+        <article class="wm-ba-card">
+          <div class="wm-ba-pair">
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-02.jpg" data-wm-alt="Renovation and strip-out debris piled for removal beside a Sunshine Coast home" aria-label="View enlarged before photo: renovation and strip-out debris piled for removal">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-02.jpg" alt="Before: renovation and strip-out debris piled for removal beside a Sunshine Coast home" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--before">Before</span>
+                </span>
+              </button>
+            </figure>
+            <span class="wm-ba-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-03.jpg" data-wm-alt="Cleared site along the side of a house after rubbish removal" aria-label="View enlarged after photo: cleared site along the side of a house">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-03.jpg" alt="After: cleared site along the side of a house after rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--after">After</span>
+                </span>
+              </button>
+            </figure>
+          </div>
+        </article>
+        <article class="wm-ba-card">
+          <div class="wm-ba-pair">
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-04.jpg" data-wm-alt="Backyard clean-out with crates, boxes and household items ready for removal" aria-label="View enlarged before photo: backyard clean-out with crates and household items">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-04.jpg" alt="Before: backyard clean-out with crates, boxes and household items ready for removal" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--before">Before</span>
+                </span>
+              </button>
+            </figure>
+            <span class="wm-ba-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-05.jpg" data-wm-alt="Site clearance beside a shipping container with fence materials removed" aria-label="View enlarged after photo: site clearance beside a shipping container">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-05.jpg" alt="After: site clearance beside a shipping container with fence materials removed" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--after">After</span>
+                </span>
+              </button>
+            </figure>
+          </div>
+        </article>
+        <article class="wm-ba-card">
+          <div class="wm-ba-pair">
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-06.jpg" data-wm-alt="Balcony carpet and underlay strip-out during a restoration clean up" aria-label="View enlarged before photo: balcony carpet and underlay strip-out">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-06.jpg" alt="Before: balcony carpet and underlay strip-out during a restoration clean up" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--before">Before</span>
+                </span>
+              </button>
+            </figure>
+            <span class="wm-ba-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-07.jpg" data-wm-alt="Cleared balcony tiles after carpet removal and site clean up" aria-label="View enlarged after photo: cleared balcony tiles after carpet removal">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-07.jpg" alt="After: cleared balcony tiles after carpet removal and site clean up" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--after">After</span>
+                </span>
+              </button>
+            </figure>
+          </div>
+        </article>
+        <article class="wm-ba-card">
+          <div class="wm-ba-pair">
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-11.jpg" data-wm-alt="Large rubbish pile ready for removal beside a shipping container" aria-label="View enlarged before photo: large rubbish pile beside a shipping container">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-11.jpg" alt="Before: large rubbish pile ready for removal beside a shipping container" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--before">Before</span>
+                </span>
+              </button>
+            </figure>
+            <span class="wm-ba-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-12.jpg" data-wm-alt="Cleared site beside a shipping container after rubbish removal" aria-label="View enlarged after photo: cleared site beside a shipping container">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-12.jpg" alt="After: cleared site beside a shipping container after rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--after">After</span>
+                </span>
+              </button>
+            </figure>
+          </div>
+        </article>
+        <article class="wm-ba-card">
+          <div class="wm-ba-pair">
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-14.jpg" data-wm-alt="Renovation tile and debris piled on a tarp before rubbish removal" aria-label="View enlarged before photo: renovation tile and debris on a tarp">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-14.jpg" alt="Before: renovation tile and debris piled on a tarp before rubbish removal" style="object-position: center 62%" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--before">Before</span>
+                </span>
+              </button>
+            </figure>
+            <span class="wm-ba-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-15.jpg" data-wm-alt="Cleared backyard after tile and rubbish removal beside a pool" aria-label="View enlarged after photo: cleared backyard beside a pool">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-15.jpg" alt="After: cleared backyard after tile and rubbish removal beside a pool" style="object-position: center 58%" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--after">After</span>
+                </span>
+              </button>
+            </figure>
+          </div>
+        </article>
+        <article class="wm-ba-card">
+          <div class="wm-ba-pair">
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-17.jpg" data-wm-alt="Pile of timber and building waste ready for rubbish removal" aria-label="View enlarged before photo: pile of timber and building waste">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-17.jpg" alt="Before: pile of timber and building waste ready for rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--before">Before</span>
+                </span>
+              </button>
+            </figure>
+            <span class="wm-ba-arrow" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+            <figure class="wm-ba-shot">
+              <button type="button" data-wm-lightbox="assets/work-in-action-18.jpg" data-wm-alt="Cleared garden path and gravel border after rubbish removal" aria-label="View enlarged after photo: cleared garden path and gravel border">
+                <span class="wm-ba-frame">
+                  <img src="assets/work-in-action-18.jpg" alt="After: cleared garden path and gravel border after rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
+                  <span class="wm-ba-badge wm-ba-badge--after">After</span>
+                </span>
+              </button>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work-in-action" class="py-14 sm:py-20 bg-[#f3f5f0] border-t border-dark/10" aria-labelledby="work-in-action-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12 animate-on-scroll">
+        <h2 id="work-in-action-heading" class="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-dark mb-4">Our Work in Action</h2>
+      </div>
+      <div class="wm-action-grid max-w-5xl mx-auto animate-on-scroll">
+        <figure class="wm-action-shot">
+          <button type="button" data-wm-lightbox="assets/work-in-action-01.jpg" data-wm-alt="WayMaker team member with a fully loaded rubbish trailer at a disposal facility" aria-label="View enlarged photo: WayMaker team member with a fully loaded rubbish trailer">
+            <span class="wm-action-frame">
+              <img src="assets/work-in-action-01.jpg" alt="WayMaker team member with a fully loaded rubbish trailer at a disposal facility" width="768" height="1024" loading="lazy" decoding="async" />
+            </span>
+          </button>
         </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-02.jpg" alt="Renovation and strip-out debris piled for removal beside a Sunshine Coast home" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
+        <figure class="wm-action-shot">
+          <button type="button" data-wm-lightbox="assets/work-in-action-08.jpg" data-wm-alt="Caged trailer loaded with household items, timber and rubbish for removal" aria-label="View enlarged photo: caged trailer loaded with household items and timber">
+            <span class="wm-action-frame">
+              <img src="assets/work-in-action-08.jpg" alt="Caged trailer loaded with household items, timber and rubbish for removal" width="768" height="1024" loading="lazy" decoding="async" />
+            </span>
+          </button>
         </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-03.jpg" alt="Cleared site along the side of a house after rubbish removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
+        <figure class="wm-action-shot">
+          <button type="button" data-wm-lightbox="assets/work-in-action-09.jpg" data-wm-alt="Caged trailer loaded with household items, furniture and rubbish for removal" aria-label="View enlarged photo: caged trailer loaded with household items and furniture">
+            <span class="wm-action-frame">
+              <img src="assets/work-in-action-09.jpg" alt="Caged trailer loaded with household items, furniture and rubbish for removal" width="768" height="1024" loading="lazy" decoding="async" />
+            </span>
+          </button>
         </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-08.jpg" alt="Caged trailer loaded with household items, timber and rubbish for removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
+        <figure class="wm-action-shot">
+          <button type="button" data-wm-lightbox="assets/work-in-action-10.jpg" data-wm-alt="WayMaker ute loaded with bathroom renovation debris including vanity and bathtub" aria-label="View enlarged photo: WayMaker ute loaded with bathroom renovation debris">
+            <span class="wm-action-frame">
+              <img src="assets/work-in-action-10.jpg" alt="WayMaker ute loaded with bathroom renovation debris including vanity and bathtub" width="768" height="1024" loading="lazy" decoding="async" />
+            </span>
+          </button>
         </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-04.jpg" alt="Backyard clean-out with crates, boxes and household items ready for removal" class="absolute inset-0 w-full h-full object-cover object-center" width="768" height="1024" loading="lazy" decoding="async" />
+        <figure class="wm-action-shot">
+          <button type="button" data-wm-lightbox="assets/work-in-action-13.jpg" data-wm-alt="Caged trailer loaded with household rubbish and waste for removal" aria-label="View enlarged photo: caged trailer loaded with household rubbish">
+            <span class="wm-action-frame">
+              <img src="assets/work-in-action-13.jpg" alt="Caged trailer loaded with household rubbish and waste for removal" style="object-position: center 40%" width="768" height="1024" loading="lazy" decoding="async" />
+            </span>
+          </button>
         </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-05.jpg" alt="Site clearance beside a shipping container with fence materials removed" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-09.jpg" alt="Caged trailer loaded with household items, furniture and rubbish for removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-06.jpg" alt="Balcony carpet and underlay strip-out during a restoration clean up" class="absolute inset-0 w-full h-full object-cover object-center" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-07.jpg" alt="Cleared balcony tiles after carpet removal and site clean up" class="absolute inset-0 w-full h-full object-cover object-center" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-10.jpg" alt="WayMaker ute loaded with bathroom renovation debris including vanity and bathtub" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-11.jpg" alt="Large rubbish pile ready for removal beside a shipping container" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-12.jpg" alt="Cleared site beside a shipping container after rubbish removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-13.jpg" alt="Caged trailer loaded with household rubbish and waste for removal" class="absolute inset-0 w-full h-full object-cover object-[center_40%]" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-14.jpg" alt="Renovation tile and debris piled on a tarp before rubbish removal" class="absolute inset-0 w-full h-full object-cover object-[center_62%]" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-15.jpg" alt="Cleared backyard after tile and rubbish removal beside a pool" class="absolute inset-0 w-full h-full object-cover object-[center_58%]" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-16.jpg" alt="WayMaker ute and caged trailer loaded with mattresses for removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-17.jpg" alt="Pile of timber and building waste ready for rubbish removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="relative aspect-[3/4] rounded-xl overflow-hidden border border-dark/10 shadow-md bg-offwhite">
-          <img src="assets/work-in-action-18.jpg" alt="Cleared garden path and gravel border after rubbish removal" class="absolute inset-0 w-full h-full object-cover" width="768" height="1024" loading="lazy" decoding="async" />
+        <figure class="wm-action-shot">
+          <button type="button" data-wm-lightbox="assets/work-in-action-16.jpg" data-wm-alt="WayMaker ute and caged trailer loaded with mattresses for removal" aria-label="View enlarged photo: WayMaker ute and caged trailer loaded with mattresses">
+            <span class="wm-action-frame">
+              <img src="assets/work-in-action-16.jpg" alt="WayMaker ute and caged trailer loaded with mattresses for removal" width="768" height="1024" loading="lazy" decoding="async" />
+            </span>
+          </button>
         </figure>
       </div>
     </div>
@@ -1586,6 +1940,14 @@
     </div>
   </footer>
 
+  <dialog id="wm-gallery-lightbox" class="wm-lightbox" aria-label="Enlarged photograph">
+    <div class="wm-lightbox-inner">
+      <button type="button" class="wm-lightbox-close" id="wm-gallery-lightbox-close" aria-label="Close enlarged photograph">&times;</button>
+      <img id="wm-gallery-lightbox-img" alt="" />
+      <p class="wm-lightbox-caption" id="wm-gallery-lightbox-caption"></p>
+    </div>
+  </dialog>
+
   <!-- Contact confirmation / error (FormSubmit AJAX — no full-page redirect) -->
   <div
     id="contact-modal-overlay"
@@ -1616,6 +1978,43 @@
   </div>
 
   <script src="assets/waymaker-nav-dropdown.js" defer></script>
+  <script>
+    (function () {
+      var dialog = document.getElementById('wm-gallery-lightbox');
+      var dialogImg = document.getElementById('wm-gallery-lightbox-img');
+      var dialogCaption = document.getElementById('wm-gallery-lightbox-caption');
+      var dialogClose = document.getElementById('wm-gallery-lightbox-close');
+      if (dialog && dialogImg) {
+        function openGalleryLightbox(src, alt) {
+          dialogImg.src = src;
+          dialogImg.alt = alt || '';
+          if (dialogCaption) dialogCaption.textContent = alt || '';
+          if (typeof dialog.showModal === 'function') dialog.showModal();
+          else dialog.setAttribute('open', '');
+          if (dialogClose) dialogClose.focus();
+        }
+        function closeGalleryLightbox() {
+          if (typeof dialog.close === 'function' && dialog.open) dialog.close();
+          else dialog.removeAttribute('open');
+          dialogImg.removeAttribute('src');
+        }
+        document.addEventListener('click', function (ev) {
+          var trigger = ev.target.closest('[data-wm-lightbox]');
+          if (!trigger) return;
+          ev.preventDefault();
+          openGalleryLightbox(trigger.getAttribute('data-wm-lightbox'), trigger.getAttribute('data-wm-alt') || '');
+        });
+        if (dialogClose) dialogClose.addEventListener('click', closeGalleryLightbox);
+        dialog.addEventListener('click', function (ev) {
+          if (ev.target === dialog) closeGalleryLightbox();
+        });
+        dialog.addEventListener('cancel', function (ev) {
+          ev.preventDefault();
+          closeGalleryLightbox();
+        });
+      }
+    })();
+  </script>
   <script>
     (function () {
       var navbar = document.getElementById('navbar');
