@@ -848,6 +848,227 @@
         max-width: none;
       }
     }
+
+    .wm-remove {
+      background: #f8f9f6;
+    }
+    .wm-remove-inner {
+      max-width: 78rem;
+    }
+    .wm-remove-head {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.85rem;
+      margin-bottom: 1.75rem;
+    }
+    .wm-remove-head h2 {
+      margin: 0;
+      color: #202723;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+    .wm-remove-lead {
+      margin: 0;
+      max-width: 36rem;
+      color: rgba(32, 39, 35, 0.62);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .wm-remove-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .wm-remove-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .wm-remove-panel {
+      border-radius: 16px;
+      padding: 1.45rem 1.4rem 1.25rem;
+    }
+    .wm-remove-panel h3 {
+      margin: 0 0 1.1rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+    .wm-remove-panel--charcoal {
+      background: #202723;
+    }
+    .wm-remove-panel--charcoal h3 {
+      color: #84c63d;
+      margin-bottom: 1.15rem;
+    }
+    .wm-remove-panel--sage {
+      background: #e7ede2;
+    }
+    .wm-remove-panel--sage h3 {
+      color: #202723;
+    }
+    .wm-remove-list,
+    .wm-remove-cols {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .wm-remove-list li {
+      padding: 0.9rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+    .wm-remove-list li:first-child { padding-top: 0.15rem; }
+    .wm-remove-list li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+    .wm-remove-cols {
+      display: grid;
+      grid-template-columns: 1fr;
+      row-gap: 0.75rem;
+    }
+    @media (min-width: 640px) {
+      .wm-remove-cols {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 1.5rem;
+        row-gap: 0.85rem;
+      }
+    }
+    .wm-remove-cols li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      color: #202723;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 500;
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+    .wm-remove-cols li::before {
+      content: '';
+      width: 0.38rem;
+      height: 0.38rem;
+      margin-top: 0.42rem;
+      border-radius: 1px;
+      background: #84c63d;
+      flex-shrink: 0;
+    }
+    .wm-remove-banner {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 1rem;
+      margin-top: 0.85rem;
+      padding: 1.15rem 1.25rem;
+      border-radius: 14px;
+      background: #84c63d;
+    }
+    .wm-remove-banner h3 {
+      margin: 0;
+      color: #202723;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+    .wm-remove-banner p {
+      margin: 0.28rem 0 0;
+      color: rgba(32, 39, 35, 0.82);
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
+    .wm-remove-quote {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 3rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      background: #202723;
+      color: #ffffff;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .wm-remove-quote:hover {
+      background: #2c3530;
+      color: #ffffff;
+    }
+    .wm-remove-quote:focus-visible {
+      outline: 2px solid #202723;
+      outline-offset: 3px;
+    }
+    @media (min-width: 960px) {
+      .wm-remove-head {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2.5rem;
+        margin-bottom: 2rem;
+      }
+      .wm-remove-lead {
+        max-width: 18.5rem;
+        text-align: right;
+      }
+      .wm-remove-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 1rem;
+        align-items: stretch;
+      }
+      .wm-remove-stack {
+        gap: 1rem;
+        height: 100%;
+      }
+      .wm-remove-panel {
+        padding: 1.7rem 1.65rem 1.45rem;
+      }
+      .wm-remove-panel--charcoal {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+      .wm-remove-panel--sage {
+        flex: 1 1 0;
+      }
+      .wm-remove-list {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .wm-remove-list li {
+        flex: 1 1 0;
+        display: flex;
+        align-items: center;
+        padding: 0;
+      }
+      .wm-remove-list li:first-child { padding-top: 0; }
+      .wm-remove-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        margin-top: 1rem;
+        padding: 1.15rem 1.2rem 1.15rem 1.5rem;
+      }
+      .wm-remove-quote {
+        width: auto;
+        min-width: 15.5rem;
+        padding: 0.85rem 1.35rem;
+      }
+    }
     .homepage-trust-strip {
       display: flex;
       flex-direction: column;
@@ -1280,31 +1501,47 @@
     </div>
   </section>
 
-  <section id="services" class="py-14 sm:py-20 bg-white border-t border-dark/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10 animate-on-scroll">
-        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-dark mb-4">What We Remove</h2>
-        <p class="text-dark/80 text-base sm:text-lg leading-relaxed">
-          From single items to full cleanouts, we can take care of the loading, removal and disposal for you.
-        </p>
+  <section id="services" class="wm-remove py-14 sm:py-20" aria-labelledby="services-heading">
+    <div class="wm-remove-inner mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="wm-remove-head animate-on-scroll">
+        <h2 id="services-heading" class="font-heading font-extrabold text-4xl sm:text-5xl">What We Remove</h2>
+        <p class="wm-remove-lead">From single items to full cleanouts, we can take care of the loading, removal and disposal for you.</p>
       </div>
-      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 max-w-5xl mx-auto mb-6 sm:mb-7">
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Furniture</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Mattresses</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Household rubbish</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Green waste</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>White goods</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Renovation waste</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Garage cleanouts</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>End of lease rubbish</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>Deceased estate items</span></li>
-        <li class="flex items-center gap-2 font-heading font-semibold text-sm sm:text-base text-dark bg-[#f8f8f6] border border-dark/8 rounded-lg px-3 py-2.5"><i class="fa-solid fa-check text-logo text-base shrink-0 bg-logo/10 w-6 h-6 inline-flex items-center justify-center rounded-full" aria-hidden="true"></i><span>General junk</span></li>
-      </ul>
-      <div class="text-center max-w-2xl mx-auto animate-on-scroll">
-        <p class="text-dark/80 text-base sm:text-lg leading-relaxed mb-5">Not sure if we can take it? Send us a photo and we'll let you know.</p>
-        <div class="page-cta-row max-w-md">
-          <a href="sms:0423101334" class="hero-cta" aria-label="Text photos for a quote">TEXT PHOTOS FOR A QUOTE</a>
+      <div class="wm-remove-layout animate-on-scroll">
+        <article class="wm-remove-panel wm-remove-panel--charcoal">
+          <h3>Household items</h3>
+          <ul class="wm-remove-list">
+            <li>Furniture</li>
+            <li>Mattresses</li>
+            <li>White goods</li>
+            <li>Household rubbish</li>
+          </ul>
+        </article>
+        <div class="wm-remove-stack">
+          <article class="wm-remove-panel wm-remove-panel--sage">
+            <h3>Property cleanouts</h3>
+            <ul class="wm-remove-cols">
+              <li>Garage cleanouts</li>
+              <li>End of lease rubbish</li>
+              <li>Deceased estate items</li>
+            </ul>
+          </article>
+          <article class="wm-remove-panel wm-remove-panel--sage">
+            <h3>General &amp; trade waste</h3>
+            <ul class="wm-remove-cols">
+              <li>Green waste</li>
+              <li>Renovation waste</li>
+              <li>General junk</li>
+            </ul>
+          </article>
         </div>
+      </div>
+      <div class="wm-remove-banner animate-on-scroll">
+        <div>
+          <h3>Not sure if we can take it?</h3>
+          <p>Send us a photo and we'll let you know.</p>
+        </div>
+        <a href="sms:0423101334" class="wm-remove-quote" aria-label="Text photos for a quote">Text photos for a quote</a>
       </div>
     </div>
   </section>
