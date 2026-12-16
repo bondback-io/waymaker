@@ -1070,44 +1070,6 @@
         padding: 0.85rem 1.35rem;
       }
     }
-    .homepage-trust-strip {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem 1.75rem;
-      margin: 0 auto 1.75rem;
-      padding: 0;
-      list-style: none;
-      font-family: 'Poppins', system-ui, sans-serif;
-      font-weight: 600;
-      font-size: 0.82rem;
-      color: rgba(35, 37, 41, 0.7);
-      text-align: center;
-    }
-    .homepage-trust-strip li {
-      display: inline-flex;
-      align-items: center;
-    }
-    @media (min-width: 640px) {
-      .homepage-trust-strip {
-        flex-direction: row;
-        flex-wrap: wrap;
-        font-size: 0.9rem;
-        gap: 0.5rem 1.75rem;
-      }
-      .homepage-trust-strip li:not(:last-child)::after {
-        content: '';
-        display: inline-block;
-        width: 4px;
-        height: 4px;
-        margin-left: 1.75rem;
-        border-radius: 50%;
-        background: #6dba2e;
-        vertical-align: middle;
-        transform: translateY(-1px);
-      }
-    }
 
     /* Before & after showcase + supporting work gallery */
     .wm-showcase {
@@ -1724,11 +1686,6 @@
 
   <section id="google-reviews" class="py-14 sm:py-20 bg-white border-t border-dark/10" aria-labelledby="google-reviews-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <ul class="homepage-trust-strip animate-on-scroll" aria-label="Trust points">
-        <li><span class="text-[#fbbc04] tracking-tight" aria-hidden="true">★★★★★</span> Google Reviews</li>
-        <li>Local Sunshine Coast Business</li>
-        <li>Fully Insured</li>
-      </ul>
       <div class="text-center max-w-3xl mx-auto mb-12 animate-on-scroll">
         <h2 id="google-reviews-heading" class="font-heading font-bold text-logo uppercase tracking-widest text-base sm:text-lg mb-4 inline-flex items-center justify-center gap-2.5">
           <img
