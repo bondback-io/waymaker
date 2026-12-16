@@ -916,16 +916,38 @@
       }
     }
     .wm-pair-btn {
-      display: block;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.55rem;
       width: 100%;
       margin: 0;
       padding: 0;
       border: 0;
       background: transparent;
       cursor: zoom-in;
-      text-align: left;
+      text-align: center;
       border-radius: 14px;
     }
+    .wm-pair-labels {
+      display: flex;
+      gap: 2px;
+    }
+    .wm-label {
+      flex: 1 1 0;
+      min-width: 0;
+      font-family: 'Poppins', system-ui, sans-serif;
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+    @media (min-width: 640px) {
+      .wm-pair-btn { gap: 0.7rem; }
+      .wm-label { font-size: 0.8125rem; }
+    }
+    .wm-label--before { color: #232529; }
+    .wm-label--after { color: #6dba2e; }
     .wm-pair-btn:focus-visible,
     .wm-work-btn:focus-visible {
       outline: 2px solid #6dba2e;
@@ -966,40 +988,6 @@
       height: 100%;
       object-fit: cover;
       object-position: center;
-    }
-    .wm-badge {
-      position: absolute;
-      top: 0.45rem;
-      z-index: 2;
-      padding: 0.28rem 0.42rem;
-      border-radius: 0.2rem;
-      font-family: 'Poppins', system-ui, sans-serif;
-      font-size: 0.625rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      line-height: 1;
-      text-transform: uppercase;
-      color: #ffffff;
-      pointer-events: none;
-    }
-    @media (min-width: 640px) {
-      .wm-badge {
-        top: 0.6rem;
-        font-size: 0.6875rem;
-        padding: 0.34rem 0.5rem;
-      }
-    }
-    .wm-badge--before {
-      left: 0.45rem;
-      background: #232529;
-    }
-    .wm-badge--after {
-      right: 0.45rem;
-      background: #6dba2e;
-    }
-    @media (min-width: 640px) {
-      .wm-badge--before { left: 0.6rem; }
-      .wm-badge--after { right: 0.6rem; }
     }
     .wm-work {
       background: #f3f5f0;
@@ -1376,84 +1364,96 @@
       <div class="wm-ba-grid animate-on-scroll">
         <article>
           <button type="button" class="wm-pair-btn" data-wm-kind="pair" data-src-before="assets/work-in-action-02.jpg" data-alt-before="Renovation and strip-out debris piled for removal beside a Sunshine Coast home" data-src-after="assets/work-in-action-03.jpg" data-alt-after="Cleared site along the side of a house after rubbish removal" aria-label="View enlarged before and after: renovation debris beside a home, then the cleared site">
+            <span class="wm-pair-labels">
+              <span class="wm-label wm-label--before">Before</span>
+              <span class="wm-label wm-label--after">After</span>
+            </span>
             <span class="wm-pair-frame">
               <span class="wm-shot wm-shot--before">
                 <img src="assets/work-in-action-02.jpg" alt="Before: renovation and strip-out debris piled for removal beside a Sunshine Coast home" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--before">Before</span>
               </span>
               <span class="wm-shot wm-shot--after">
                 <img src="assets/work-in-action-03.jpg" alt="After: cleared site along the side of a house after rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--after">After</span>
               </span>
             </span>
           </button>
         </article>
         <article>
           <button type="button" class="wm-pair-btn" data-wm-kind="pair" data-src-before="assets/work-in-action-04.jpg" data-alt-before="Backyard clean-out with crates, boxes and household items ready for removal" data-src-after="assets/work-in-action-05.jpg" data-alt-after="Site clearance beside a shipping container with fence materials removed" aria-label="View enlarged before and after: backyard clean-out, then the cleared site">
+            <span class="wm-pair-labels">
+              <span class="wm-label wm-label--before">Before</span>
+              <span class="wm-label wm-label--after">After</span>
+            </span>
             <span class="wm-pair-frame">
               <span class="wm-shot wm-shot--before">
                 <img src="assets/work-in-action-04.jpg" alt="Before: backyard clean-out with crates, boxes and household items ready for removal" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--before">Before</span>
               </span>
               <span class="wm-shot wm-shot--after">
                 <img src="assets/work-in-action-05.jpg" alt="After: site clearance beside a shipping container with fence materials removed" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--after">After</span>
               </span>
             </span>
           </button>
         </article>
         <article>
           <button type="button" class="wm-pair-btn" data-wm-kind="pair" data-src-before="assets/work-in-action-06.jpg" data-alt-before="Balcony carpet and underlay strip-out during a restoration clean up" data-src-after="assets/work-in-action-07.jpg" data-alt-after="Cleared balcony tiles after carpet removal and site clean up" aria-label="View enlarged before and after: balcony carpet strip-out, then cleared tiles">
+            <span class="wm-pair-labels">
+              <span class="wm-label wm-label--before">Before</span>
+              <span class="wm-label wm-label--after">After</span>
+            </span>
             <span class="wm-pair-frame">
               <span class="wm-shot wm-shot--before">
                 <img src="assets/work-in-action-06.jpg" alt="Before: balcony carpet and underlay strip-out during a restoration clean up" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--before">Before</span>
               </span>
               <span class="wm-shot wm-shot--after">
                 <img src="assets/work-in-action-07.jpg" alt="After: cleared balcony tiles after carpet removal and site clean up" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--after">After</span>
               </span>
             </span>
           </button>
         </article>
         <article>
           <button type="button" class="wm-pair-btn" data-wm-kind="pair" data-src-before="assets/work-in-action-11.jpg" data-alt-before="Large rubbish pile ready for removal beside a shipping container" data-src-after="assets/work-in-action-12.jpg" data-alt-after="Cleared site beside a shipping container after rubbish removal" aria-label="View enlarged before and after: rubbish pile beside a container, then the cleared site">
+            <span class="wm-pair-labels">
+              <span class="wm-label wm-label--before">Before</span>
+              <span class="wm-label wm-label--after">After</span>
+            </span>
             <span class="wm-pair-frame">
               <span class="wm-shot wm-shot--before">
                 <img src="assets/work-in-action-11.jpg" alt="Before: large rubbish pile ready for removal beside a shipping container" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--before">Before</span>
               </span>
               <span class="wm-shot wm-shot--after">
                 <img src="assets/work-in-action-12.jpg" alt="After: cleared site beside a shipping container after rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--after">After</span>
               </span>
             </span>
           </button>
         </article>
         <article>
           <button type="button" class="wm-pair-btn" data-wm-kind="pair" data-src-before="assets/work-in-action-14.jpg" data-alt-before="Renovation tile and debris piled on a tarp before rubbish removal" data-src-after="assets/work-in-action-15.jpg" data-alt-after="Cleared backyard after tile and rubbish removal beside a pool" aria-label="View enlarged before and after: tile debris on a tarp, then the cleared backyard">
+            <span class="wm-pair-labels">
+              <span class="wm-label wm-label--before">Before</span>
+              <span class="wm-label wm-label--after">After</span>
+            </span>
             <span class="wm-pair-frame">
               <span class="wm-shot wm-shot--before">
                 <img src="assets/work-in-action-14.jpg" alt="Before: renovation tile and debris piled on a tarp before rubbish removal" style="object-position: center 62%" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--before">Before</span>
               </span>
               <span class="wm-shot wm-shot--after">
                 <img src="assets/work-in-action-15.jpg" alt="After: cleared backyard after tile and rubbish removal beside a pool" style="object-position: center 58%" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--after">After</span>
               </span>
             </span>
           </button>
         </article>
         <article>
           <button type="button" class="wm-pair-btn" data-wm-kind="pair" data-src-before="assets/work-in-action-17.jpg" data-alt-before="Pile of timber and building waste ready for rubbish removal" data-src-after="assets/work-in-action-18.jpg" data-alt-after="Cleared garden path and gravel border after rubbish removal" aria-label="View enlarged before and after: timber and building waste, then the cleared garden path">
+            <span class="wm-pair-labels">
+              <span class="wm-label wm-label--before">Before</span>
+              <span class="wm-label wm-label--after">After</span>
+            </span>
             <span class="wm-pair-frame">
               <span class="wm-shot wm-shot--before">
                 <img src="assets/work-in-action-17.jpg" alt="Before: pile of timber and building waste ready for rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--before">Before</span>
               </span>
               <span class="wm-shot wm-shot--after">
                 <img src="assets/work-in-action-18.jpg" alt="After: cleared garden path and gravel border after rubbish removal" width="768" height="1024" loading="lazy" decoding="async" />
-                <span class="wm-badge wm-badge--after">After</span>
               </span>
             </span>
           </button>
